@@ -16,3 +16,39 @@
 [submodule "host-files-plugin"]
 	path = host-files-plugin
 	url = https://github.com/sudzekai-web-os/host-files-plugin
+[submodule "desktop-database-plugin"]
+	path = desktop-database-plugin
+	url = .\\desktop-database-plugin\\
+[submodule "desktop-docker-plugin"]
+	path = desktop-docker-plugin
+	url = .\\desktop-docker-plugin\\
+[submodule "desktop-filesystem-plugin"]
+	path = desktop-filesystem-plugin
+	url = .\\desktop-filesystem-plugin\\
+[submodule "desktop-sysinfo-plugin"]
+	path = desktop-sysinfo-plugin
+	url = .\\desktop-sysinfo-plugin\\
+[submodule "desktop-systemctl-plugin"]
+	path = desktop-systemctl-plugin
+	url = .\\desktop-systemctl-plugin\\
+[submodule "host-database-plugin"]
+	path = host-database-plugin
+	url = .\\host-database-plugin\\
+[submodule "host-docker-plugin"]
+	path = host-docker-plugin
+	url = .\\host-docker-plugin\\
+[submodule "host-filesystem-plugin"]
+	path = host-filesystem-plugin
+	url = .\\host-filesystem-plugin\\
+[submodule "host-sysinfo-plugin"]
+	path = host-sysinfo-plugin
+	url = .\\host-sysinfo-plugin\\
+[submodule "host-systemctl-plugin"]
+	path = host-systemctl-plugin
+	url = .\\host-systemctl-plugin\\
+[submodule "linctrl-desktop"]
+	path = linctrl-desktop
+	url = .\\linctrl-desktop\\
+[submodule "organization-profile"]
+	path = organization-profile
+	url = .\\organization-profile\\

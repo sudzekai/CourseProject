@@ -320,6 +320,9 @@ paket-files/
 # FAKE - F# Make
 .fake/
 
+# Local agent instructions
+AGENTS.md
+
 # CodeRush personal settings
 .cr/personal
 
