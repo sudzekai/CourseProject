@@ -4,51 +4,39 @@
 [submodule "host"]
 	path = host
 	url = https://github.com/sudzekai-web-os/host
-[submodule "files-module"]
-	path = files-module
-	url = https://github.com/sudzekai-web-os/files-module
-[submodule "directories-module"]
-	path = directories-module
-	url = https://github.com/sudzekai-web-os/directories-module
-[submodule "host-directories-plugin"]
-	path = host-directories-plugin
-	url = https://github.com/sudzekai-web-os/host-directories-plugin
-[submodule "host-files-plugin"]
-	path = host-files-plugin
-	url = https://github.com/sudzekai-web-os/host-files-plugin
 [submodule "desktop-database-plugin"]
 	path = desktop-database-plugin
-	url = .\\desktop-database-plugin\\
+	url = https://github.com/sudzekai-web-os/desktop-database-plugin.git
 [submodule "desktop-docker-plugin"]
 	path = desktop-docker-plugin
-	url = .\\desktop-docker-plugin\\
+	url = https://github.com/sudzekai-web-os/desktop-docker-plugin.git
 [submodule "desktop-filesystem-plugin"]
 	path = desktop-filesystem-plugin
-	url = .\\desktop-filesystem-plugin\\
+	url = https://github.com/sudzekai-web-os/desktop-filesystem-plugin.git
 [submodule "desktop-sysinfo-plugin"]
 	path = desktop-sysinfo-plugin
-	url = .\\desktop-sysinfo-plugin\\
+	url = https://github.com/sudzekai-web-os/desktop-sysinfo-plugin.git
 [submodule "desktop-systemctl-plugin"]
 	path = desktop-systemctl-plugin
-	url = .\\desktop-systemctl-plugin\\
+	url = https://github.com/sudzekai-web-os/desktop-systemctl-plugin.git
 [submodule "host-database-plugin"]
 	path = host-database-plugin
-	url = .\\host-database-plugin\\
+	url = https://github.com/sudzekai-web-os/host-database-plugin
 [submodule "host-docker-plugin"]
 	path = host-docker-plugin
-	url = .\\host-docker-plugin\\
+	url = https://github.com/sudzekai-web-os/host-docker-plugin.git
 [submodule "host-filesystem-plugin"]
 	path = host-filesystem-plugin
-	url = .\\host-filesystem-plugin\\
+	url = https://github.com/sudzekai-web-os/host-filesystem-plugin
 [submodule "host-sysinfo-plugin"]
 	path = host-sysinfo-plugin
-	url = .\\host-sysinfo-plugin\\
+	url = https://github.com/sudzekai-web-os/host-sysinfo-plugin.git
 [submodule "host-systemctl-plugin"]
 	path = host-systemctl-plugin
-	url = .\\host-systemctl-plugin\\
+	url = https://github.com/sudzekai-web-os/host-systemctl-plugin.git
 [submodule "linctrl-desktop"]
 	path = linctrl-desktop
-	url = .\\linctrl-desktop\\
+	url = https://github.com/sudzekai-web-os/linctrl-desktop.git
 [submodule "organization-profile"]
 	path = organization-profile
-	url = .\\organization-profile\\
+	url = https://github.com/sudzekai-web-os/.github.git
