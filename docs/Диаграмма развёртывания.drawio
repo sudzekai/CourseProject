@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="0J1w1S19bVLI914MvPy2">
+    <mxGraphModel dx="720" dy="456" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AI89sd5ZixhBbu7K_O7o-1" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Linux-сервер" vertex="1">
+          <mxGeometry height="90" width="140" x="340" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="AI89sd5ZixhBbu7K_O7o-2" parent="AI89sd5ZixhBbu7K_O7o-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Серверное API" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AI89sd5ZixhBbu7K_O7o-4" parent="AI89sd5ZixhBbu7K_O7o-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Плагины API" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AI89sd5ZixhBbu7K_O7o-5" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Сервер БД" vertex="1">
+          <mxGeometry height="60" width="140" x="590" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="AI89sd5ZixhBbu7K_O7o-6" parent="AI89sd5ZixhBbu7K_O7o-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="СУБД" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AI89sd5ZixhBbu7K_O7o-9" edge="1" parent="1" source="AI89sd5ZixhBbu7K_O7o-1" style="endArrow=none;html=1;rounded=0;" target="AI89sd5ZixhBbu7K_O7o-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="510" y="470" as="sourcePoint" />
+            <mxPoint x="560" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AI89sd5ZixhBbu7K_O7o-10" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Клиентская-машина" vertex="1">
+          <mxGeometry height="90" width="140" x="150" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="AI89sd5ZixhBbu7K_O7o-11" parent="AI89sd5ZixhBbu7K_O7o-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Клиентское приложение" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AI89sd5ZixhBbu7K_O7o-12" parent="AI89sd5ZixhBbu7K_O7o-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Плагины клиентского приложения" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AI89sd5ZixhBbu7K_O7o-13" edge="1" parent="1" source="AI89sd5ZixhBbu7K_O7o-10" style="endArrow=none;html=1;rounded=0;" target="AI89sd5ZixhBbu7K_O7o-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="420" y="470" as="sourcePoint" />
+            <mxPoint x="470" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
