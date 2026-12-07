@@ -1,0 +1,68 @@
+<mxfile host="Electron" modified="2026-12-07T07:08:59.810Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/23.1.5 Chrome/120.0.6099.109 Electron/28.1.0 Safari/537.36" etag="e_pgt_FuiodmOQD273WB" version="23.1.5" type="device">
+  <diagram name="Страница — 1" id="cQpW7ql-2ZI2R_zhmf4r">
+    <mxGraphModel dx="1434" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-1" value="&lt;i&gt;«device»&lt;br&gt;&lt;/i&gt;&lt;b&gt;Компьютер пользователя&lt;/b&gt;" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="70" y="200" width="210" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-2" value="&lt;i&gt;«execution environment»&lt;br&gt;&lt;/i&gt;&lt;b&gt;Windows 10+ или Linux&lt;/b&gt;" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" vertex="1" parent="ZT1HGe-GbMpVZOJ-AVfs-1">
+          <mxGeometry width="160" height="100" relative="1" as="geometry">
+            <mxPoint x="25" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-3" value="LinCtrl" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="ZT1HGe-GbMpVZOJ-AVfs-1">
+          <mxGeometry x="48.7" y="99.99764705882352" width="112.6" height="37.64705882352941" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-4" value="&lt;i&gt;«device»&lt;/i&gt;&lt;br&gt;&lt;b&gt;Сервер системы&lt;/b&gt;" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="300" y="320" width="490" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-5" value="&lt;i&gt;«execution environment»&lt;br&gt;&lt;/i&gt;Nginx (Reverse Proxy)" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" vertex="1" parent="ZT1HGe-GbMpVZOJ-AVfs-4">
+          <mxGeometry width="170" height="80" relative="1" as="geometry">
+            <mxPoint x="19" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-8" value="&lt;i&gt;«execution environment»&lt;/i&gt;&lt;br&gt;&lt;b&gt;Windows 10+ или Linux&lt;/b&gt;" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" vertex="1" parent="ZT1HGe-GbMpVZOJ-AVfs-4">
+          <mxGeometry x="280" y="50" width="169.6" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-9" value="" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=30;exitDy=0;exitPerimeter=0;entryX=0;entryY=0;entryDx=40;entryDy=170;entryPerimeter=0;" edge="1" parent="ZT1HGe-GbMpVZOJ-AVfs-4" source="ZT1HGe-GbMpVZOJ-AVfs-5" target="ZT1HGe-GbMpVZOJ-AVfs-8">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="70.92105263157895" y="13.33333333333333" as="sourcePoint" />
+            <mxPoint x="103.15789473684211" y="-20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-10" value="LinCtrlApi" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="ZT1HGe-GbMpVZOJ-AVfs-4">
+          <mxGeometry x="311.12" y="100.00438596491227" width="107.36" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-18" value="HTTP" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="ZT1HGe-GbMpVZOJ-AVfs-4">
+          <mxGeometry x="210" y="71.57894736842105" width="60" height="12.63157894736842" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-7" value="" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0;exitDx=40;exitDy=170;exitPerimeter=0;entryX=0;entryY=0;entryDx=100;entryDy=85;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;curved=1;" edge="1" parent="1" source="ZT1HGe-GbMpVZOJ-AVfs-5" target="ZT1HGe-GbMpVZOJ-AVfs-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="460" as="sourcePoint" />
+            <mxPoint x="150" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-11" value="&lt;i&gt;«device»&lt;br&gt;&lt;/i&gt;&lt;b&gt;Сервер БД&lt;/b&gt;" style="verticalAlign=top;align=center;shape=cube;size=10;direction=south;fontStyle=0;html=1;boundedLbl=1;spacingLeft=5;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="100" y="430" width="150" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-14" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;curved=1;" edge="1" parent="1" source="ZT1HGe-GbMpVZOJ-AVfs-17" target="ZT1HGe-GbMpVZOJ-AVfs-8">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="670" y="780" as="sourcePoint" />
+            <mxPoint x="440" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-17" value="MySQL 8&lt;br&gt;БД linctrl" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="122.5" y="480" width="105" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-19" value="HTTPS" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="230" y="390" width="60" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="ZT1HGe-GbMpVZOJ-AVfs-21" value="TCP" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="330" y="500" width="60" height="15" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
